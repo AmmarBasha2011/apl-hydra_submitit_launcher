@@ -1,0 +1,20 @@
+{
+  "name": "hydra_submitit_launcher",
+  "package": "hydra-submitit-launcher",
+  "version": "1.0.0",
+  "title": "مكتبة hydra_submitit_launcher للغة APL",
+  "description": "مكتبة hydra_plugins للغة APL. كلمات عربية للغة APL تلف حزمة hydra_plugins.",
+  "entry": "hydra_submitit_launcher_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hydra-submitit-launcher"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hydra_submitit_launcher"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hydra_submitit_launcher"
+}
