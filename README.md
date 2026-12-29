@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة hydra_submitit_launcher للغة APL
 
 مكتبة hydra_plugins للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hydra_plugins`.
